@@ -1,0 +1,61 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ */
+:root {
+  /**
+   * Colores primarios y de estado
+   * ------------------------------------------------
+   */
+
+  /* Azul violáceo principal */
+  --ion-color-primary: #4c6fff;
+  --ion-color-primary-rgb: 76, 111, 255;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #425fe0;
+  --ion-color-primary-tint: #6c85ff;
+
+  /* Naranja cálido para elementos secundarios y botones */
+  --ion-color-secondary: #ff8a3d;
+  --ion-color-secondary-rgb: 255, 138, 61;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #e07a36;
+  --ion-color-secondary-tint: #ff9b5c;
+
+  /* Verde neón para mensajes de éxito */
+  --ion-color-success: #22c55e;
+  --ion-color-success-rgb: 34, 197, 94;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #1da353;
+  --ion-color-success-tint: #40cf78;
+
+  /* Rojo suave para errores / danger */
+  --ion-color-danger: #ef4444;
+  --ion-color-danger-rgb: 239, 68, 68;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #d63c3c;
+  --ion-color-danger-tint: #f45c5c;
+}
+
+/* Core CSS required for Ionic components to work properly */
+@import "@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+/* Dark mode según sistema */
+@import '@ionic/angular/css/palettes/dark.system.css';
